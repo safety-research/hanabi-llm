@@ -1,0 +1,8 @@
+hanabi-llm
+Copyright 2026 the hanabi-llm authors
+
+This project includes code derived from the Hanabi environment by nph4rd (Prime Intellect RL Residency),
+https://github.com/PrimeIntellect-ai/prime-environments/tree/main/environments/hanabi, licensed under the
+Apache License, Version 2.0. engine.py is a port of its game logic (hanabi.py, player.py, utils.py, config.py),
+and marquez_prompt.py reproduces its system prompt (prompt.py) verbatim. The changes are described in the
+docstrings of engine.py and prompts.py and in README.md.

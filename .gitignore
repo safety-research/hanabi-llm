@@ -1,0 +1,9 @@
+# local-only
+claude_client_local.py
+vendor/
+watch.sh
+runs/
+*.log
+.venv*/
+__pycache__/
+*.pyc
